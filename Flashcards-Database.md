@@ -13,7 +13,7 @@ The column headers signifies the table in the database and the rows under shows 
 |               |               | userAccountId |
 
 
-## Procedures
+## Stored Procedures
 These Procedures can be called from a sql query to simplify the process of inserting/fetching data from the database
 
 `getAllUserFlashcards (in userId nvarchar(250))`
